@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JPI Systems LLC</title>
+  <title>JPI Systems LLC — Legacy QMS Data Structuring</title>
   <style>
     * {
       box-sizing: border-box;
@@ -30,7 +30,7 @@
     }
 
     main {
-      max-width: 820px;
+      max-width: 860px;
       margin: 2.5rem auto;
       padding: 2.5rem;
       background-color: #ffffff;
@@ -40,54 +40,104 @@
 
     header {
       border-bottom: 2px solid #1e293b;
-      padding-bottom: 1rem;
+      padding-bottom: 1.25rem;
       margin-bottom: 2rem;
     }
 
     header h1 {
-      font-size: 1.9rem;
+      font-size: 1.95rem;
       color: #0f172a;
       letter-spacing: 0.02em;
+      margin-bottom: 0.25rem;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #334155;
+      margin-bottom: 0.5rem;
+    }
+
+    .meta {
+      font-size: 0.95rem;
+      color: #475569;
+    }
+
+    .meta a,
+    .contact-box a {
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .meta a:hover,
+    .contact-box a:hover {
+      text-decoration: underline;
     }
 
     section {
-      margin-bottom: 2rem;
-    }
-
-    section:last-child {
-      margin-bottom: 0;
+      margin-bottom: 2.25rem;
     }
 
     h2 {
       font-size: 1.15rem;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       color: #0f172a;
       border-bottom: 1px solid #cbd5e1;
       padding-bottom: 0.35rem;
       margin-bottom: 1rem;
     }
 
-    .role-header {
-      font-weight: 700;
+    h3 {
+      font-size: 1rem;
       color: #0f172a;
-      margin-bottom: 0.75rem;
+      margin-top: 1.25rem;
+      margin-bottom: 0.5rem;
     }
 
     p {
       margin-bottom: 1rem;
     }
 
-    ul {
+    .phase-note {
+      font-style: italic;
+      color: #475569;
+    }
+
+    .pricing-callout {
+      background-color: #f1f5f9;
+      border-left: 3px solid #1e293b;
+      padding: 0.65rem 1rem;
+      margin-top: 0.75rem;
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    ul, ol {
       padding-left: 1.4rem;
+      margin-bottom: 1rem;
     }
 
     li {
-      margin-bottom: 0.85rem;
+      margin-bottom: 0.65rem;
     }
 
     li strong {
       color: #0f172a;
+    }
+
+    .contact-box {
+      margin-top: 2.5rem;
+      padding: 1.25rem 1.5rem;
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    .contact-box p {
+      margin-bottom: 0;
     }
 
     @media (max-width: 600px) {
@@ -101,47 +151,138 @@
 <body>
 
   <div class="construction-banner">
-    Site Under Construction — Additional content and updates coming soon.
+    Site Under Construction &mdash; Additional content and updates coming soon.
   </div>
 
   <main>
     <header>
       <h1>JPI Systems LLC</h1>
+      <p class="subtitle">Legacy Quality Management System (QMS) Data Structuring for IA9100 Transition</p>
+      <p class="meta">
+        Chicago, Illinois &nbsp;|&nbsp; Contact the Founder:
+        <a href="mailto:contact@jpisystems.org">contact@jpisystems.org</a>
+      </p>
     </header>
 
     <section>
-      <h2>Professional Abstract</h2>
+      <h2>Executive Summary</h2>
       <p>
-        U.S. Citizen and Mechanical Engineer offering over 6 years of aerospace and defense experience in quality engineering, manufacturing, and technical writing. Specialize in aerospace Quality Management Systems (AS9100 Inclusive of baseline ISO 9001), supplier conformance, and First Article Inspections (FAI). Proficient in applying AI prompting and generative AI to quality engineering practices, including ITAR compliance. Demonstrated history of leading cross-functional teams, completing Root Cause Analysis (RCA), and managing supplier corrective actions (CAR), including working closely with supplier quality representatives from Lockheed Martin concluding with seamless acceptance.
+        As aerospace manufacturing transitions to the upcoming IA9100 standard, historical compliance data frozen in flat documents cannot be utilized for predictive Artificial Intelligence (AI) modeling as they are. JPI Systems transforms these frozen legacy compliance documents into machine-readable Structured Query Language (SQLite) databases by deploying a proprietary, air-gapped dual-model AI architecture.
+      </p>
+      <p>
+        Unlike standard tech firms, JPI Systems specializes in aerospace-specific machine learning. We utilize secure, localized AI models equipped with a custom Byte-Pair Encoding (BPE) tokenizer, eliminating the high hallucination rates of off-the-shelf Large Language Models (LLMs). Operating entirely through secure, United States-based isolated processing, we deliver IA9100-ready intelligence that protects your International Traffic in Arms Regulations (ITAR) restricted data.
+      </p>
+      <p>
+        <strong>Proactive Internal QMS &amp; Supply Chain Architecture:</strong> Beyond data extraction, our process establishes a comprehensive diagnostic log of both your internal auditable processes and your sub-tier supply chain&rsquo;s digital maturity. By systematically logging formatting anomalies, JPI Systems provides you with the exact intelligence needed to isolate best practices and enforce standardized digital reporting formats moving forward. This dual-diagnostic approach permanently lowers future receiving inspection costs and provides documented proof to auditors that you are actively meeting IA9100 continuous improvement mandates.
       </p>
     </section>
 
     <section>
-      <h2>Professional Experience</h2>
-      <p class="role-header">
-        JPI Systems LLC | Chicago, Illinois &mdash; Founder &amp; Quality Systems Architect | February 2026 &ndash; Present
+      <h2>The JPI Systems Data Integrity Advantage</h2>
+      <p>
+        Standard AI data structuring platforms rely on generalized, crowdsourced gig workers and probabilistic, off-the-shelf LLMs to extract data. Applying non-engineers and generalized AI to complex aerospace compliance documents results in severe data integrity failures&mdash;frequently yielding contextual accuracy rates of 30% or lower due to LLM hallucinations on rigid deterministic data.
       </p>
+      <p>JPI Systems eliminates this risk entirely through a specialized dual-model pipeline:</p>
+      <ol>
+        <li><strong>The Regulatory Model:</strong> A localized AI model adapted to parse and enforce the specific vocabulary and clauses of IA9100.</li>
+        <li><strong>The HITL/Validation Model:</strong> A secondary routing model that evaluates confidence thresholds and formats output for human review.</li>
+      </ol>
+      <p>
+        Crowdsourced workers lack the domain expertise required to accurately interpret complex metrology processes, inspection data, or sub-tier material certifications, creating an unacceptable risk of miscategorizing critical aerospace-safety characteristics. JPI Systems bridges this gap. All custom extraction logic, schema architecture, and Human-in-the-Loop (HITL) reviews are engineered and executed exclusively by a credentialed Mechanical Engineer with direct aerospace and defense quality engineering experience. We do not crowdsource, and we do not offshore. This guarantees that your legacy archives are structured with exact engineering context, absolute regulatory integrity, and strict adherence to ITAR security protocols.
+      </p>
+      <p>
+        <strong>Interdisciplinary Human Factors Expertise:</strong> The upcoming IA9100 standard increasingly requires organizations to capture and analyze data on human workforce performance, cognitive load, and human factors. Traditional aerospace engineering firms often lack the framework to objectively observe and measure human behavioral and physiological variance. JPI Systems bridges this gap by combining formal Mechanical Engineering with an extensive background in complex care coordination. Backed by formal medical professional endorsements for exceptional objective data collection and procedural adherence, JPI Systems possesses the trained analytical framework required to help you safely and accurately map the Human-in-the-Loop (HITL) metrics demanded by next-generation QMS standards.
+      </p>
+    </section>
+
+    <section>
+      <h2>Methodology &amp; Security</h2>
+      <p>
+        To protect your proprietary data, this project operates on a strict <strong>Clean Room Protocol</strong>. No phase begins until the prior phase is approved. All dual-model inference and data processing are conducted locally on completely air-gapped hardware, ensuring zero exposure to cloud networks or public AI platforms.
+      </p>
+      <p>
+        <strong>Targeted Stakeholder Integration (Single Point of Contact):</strong> While processing occurs in our isolated Clean Room environment, we recognize the necessity of gathering cross-functional context from your internal teams (Design Engineering, Quality Inspection, Sales, etc.). To gather this critical input without disrupting your daily manufacturing operations or creating scope creep, JPI Systems will route all requests for internal clarification exclusively through your designated Client Project Lead. This ensures our relational mapping perfectly aligns with your operational realities while strictly respecting your internal chain of command.
+      </p>
+    </section>
+
+    <section>
+      <h2>Phase 1: Dual-Model Architecture, Relational Mapping, and Schema Engineering</h2>
+      <p class="phase-note">
+        Scope reflects the deployment and configuration of JPI Systems' proprietary dual-model AI pipeline. This includes adapting the primary IA9100 regulatory model to parse your internal product specifications and metrology processes, resolving specific sub-tier supply chain variance, configuring the secondary HITL validation model, and establishing the normalized SQLite relational database environment.
+      </p>
+
+      <h3>Phase 1 Deliverables (Architecture &amp; Extraction)</h3>
       <ul>
-        <li>
-          <strong>Proficient in AI prompting applied to this position:</strong> Integrate generative AI by training custom Byte-Pair Encoding (BPE) tokenizers on current AS9100 text corpuses. Constrain LLM to prompt responses by restricting its range to established aerospace specifications to build a compliant data foundation, explicitly engineered to support Quality Management transitions for the upcoming release of the IA9100 standard.
-        </li>
-        <li>
-          <strong>Knowledge of AS9100 Inclusive of baseline ISO 9001:</strong> Maintain AS9100 regulatory control and architect foundational system architecture for legacy QMS data transition to IA9100.
-        </li>
-        <li>
-          <strong>Interpret drawings &amp; technical specifications:</strong> Utilize automated extraction scripts to translate complex aerospace specifications, engineering drawings &amp; BOM, including supplier certifications into structured, verifiable data.
-        </li>
-        <li>
-          <strong>Perform first article (FAI) Inspection:</strong> Translate and structure legacy First Article Inspection (FAI) documents into audit-ready structured, relational databases.
-        </li>
-        <li>
-          <strong>ITAR compliance:</strong> Architect within air-gapped native desktop applications ensuring data privacy.
-        </li>
-        <li>
-          <strong>Human factors &amp; IA9100 integration:</strong> Leveraging systems-level Mechanical Engineering principles and an analytical awareness honed over 18 years of tracking physiological healthcare data to architect QMS metrics for the upcoming IA9100 standard. Designing frameworks to isolate human performance within changing environments, with the objective of collecting daily baseline metrics across functions to capture exactly when variance emerges and establish valid SPC control limits to help guide performance improvement.
-        </li>
+        <li><strong>Normalized Relational Schema Design:</strong> Development of a highly structured SQLite database designing distinct, linked tables for Top-Level First Article Inspection (FAI) reports, Sub-Tier BOM Components, Corrective Action Reports (CAR), and Supplier Certifications, unified by complex foreign keys.</li>
+        <li><strong>Custom AI Extraction Pipelines:</strong> Engineering specific dual-model parsing logic to handle internal functional reporting, internal metrology processes, and the high-variance formatting of external supplier certifications.</li>
+        <li><strong>Statistically Representative Sampling Requirement:</strong> To successfully map internal and supplier formatting variance prior to bulk processing, the client will provide a sample of <strong>30 to 50 distinct historical document packages (BOM builds)</strong> for each selected Tier below.</li>
+      </ul>
+
+      <h3>Phase 1 Tiers (Based on BOM Complexity &amp; AI Pipeline Configuration)</h3>
+      <ul>
+        <li><strong>Tier 1 Architecture:</strong> Items up to 150 individual parts.</li>
+        <li><strong>Tier 2 Architecture:</strong> Items with 151 to 500 parts.</li>
+        <li><strong>Tier 3 Architecture:</strong> Items exceeding 500 parts.</li>
+        <li><strong>Tier 4 Architecture (Macro-Level Systems):</strong> Complex multi-assembly systems.</li>
+      </ul>
+      <p class="pricing-callout">Pricing provided by proposal / Custom SOW.</p>
+    </section>
+
+    <section>
+      <h2>Phase 2: Volume-Based Data Structuring (Dual-Model Inference Execution)</h2>
+      <p class="phase-note">
+        Scope accounts for localized hardware compute overhead, dual-model inference processing, and the manual engineering labor required to execute the strict Human-In-The-Loop (HITL) anomaly resolution protocols over volume datasets.
+      </p>
+
+      <h3>Volume Tiers (Tiered by Total Volume of Approved BOM Packages)</h3>
+      <ul>
+        <li><strong>Batch Tier A:</strong> 1 &ndash; 500 BOM Packages</li>
+        <li><strong>Batch Tier B:</strong> 501 &ndash; 2,000 BOM Packages</li>
+        <li><strong>Batch Tier C:</strong> 2,001 &ndash; 5,000 BOM Packages</li>
+      </ul>
+      <p class="pricing-callout">Pricing provided by proposal / Custom SOW.</p>
+    </section>
+
+    <section>
+      <h2>Phase 3: Final Delivery and Audit Documentation</h2>
+      <p class="phase-note">
+        Included within the Phase 2 volume engagement, this final deliverable ensures your data is immediately ready for internal use and third-party compliance audits.
+      </p>
+
+      <h3>Deliverables</h3>
+      <ul>
+        <li>The finalized SQLite database files (.db) or JSON files, ready for immediate ERP or PLM ingestion.</li>
+        <li><strong>Comprehensive Exception Log (Diagnostic Tool):</strong> A transparent audit trail detailing every document anomaly flagged by the system and the specific engineering judgment applied to resolve it. This log isolates unstructured data failures within your internal client processes as well as external supplier records, providing actionable intelligence for continuous improvement.</li>
       </ul>
     </section>
+
+    <section>
+      <h2>Optional Module: IA9100 Human Workforce Performance Analytics</h2>
+      <p>
+        As IA9100 mandates deeper measurement of worker performance, human factors, and process interaction, JPI Systems offers a specialized consulting module to architect these metrics.
+      </p>
+      <ul>
+        <li><strong>Scope:</strong> Leveraging clinical observation methodologies to design verifiable, data-driven protocols for tracking human propensity for error, behavioral shifts, and fatigue within your operational environments.</li>
+        <li><strong>Pricing:</strong> Pricing provided by proposal / Custom Statement of Work (SOW). Scope and methodology to be discussed and defined based on your specific quality management requirements and union/workforce constraints.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Scope Boundaries &amp; Constraints</h2>
+      <ul>
+        <li><strong>Digital Format Requirement:</strong> Scope assumes receipt of digitized legacy records.</li>
+        <li><strong>No Live Integration:</strong> Direct integration into the client's live ERP/PLM is strictly the responsibility of the client's IT department.</li>
+        <li><strong>Data Quality Limitation:</strong> JPI Systems extracts data as it exists. We do not re-engineer or correct historical mechanical engineering flaws.</li>
+        <li><strong>Scope Locks:</strong> Phase 2 volume scope applies strictly to product families mapped and approved during Phase 1.</li>
+      </ul>
+    </section>
+
+    <div class="contact-box">
+      <p>
+        For proposals, custom SOW inquiries, or technical discussions, contact the Founder at
+        <a href="mailto:contact@jpisystems.org">contact@jpisystems.org</a>.
+      </p>
+    </div>
   </main>
 
 </body>
