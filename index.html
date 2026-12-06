@@ -75,6 +75,29 @@
       text-decoration: underline;
     }
 
+    .copy-btn {
+      margin-left: 0.45rem;
+      padding: 0.2rem 0.55rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #1e293b;
+      background-color: #e2e8f0;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      cursor: pointer;
+      vertical-align: middle;
+    }
+
+    .copy-btn:hover {
+      background-color: #cbd5e1;
+    }
+
+    .copy-btn.copied {
+      background-color: #dcfce7;
+      border-color: #86efac;
+      color: #166534;
+    }
+
     section {
       margin-bottom: 2.25rem;
     }
@@ -161,6 +184,7 @@
       <p class="meta">
         Chicago, Illinois &nbsp;|&nbsp; Contact the Founder:
         <a href="mailto:contact@jpisystems.org">contact@jpisystems.org</a>
+        <button type="button" class="copy-btn" onclick="copyEmail(this)">Copy</button>
       </p>
     </header>
 
@@ -280,10 +304,38 @@
     <div class="contact-box">
       <p>
         For proposals, custom SOW inquiries, or technical discussions, contact the Founder at
-        <a href="mailto:contact@jpisystems.org">contact@jpisystems.org</a>.
+        <a href="mailto:contact@jpisystems.org">contact@jpisystems.org</a>
+        <button type="button" class="copy-btn" onclick="copyEmail(this)">Copy</button>
       </p>
     </div>
   </main>
+
+  <script>
+    function copyEmail(button) {
+      const email = "contact@jpisystems.org";
+
+      function showCopied() {
+        button.textContent = "Copied!";
+        button.classList.add("copied");
+        setTimeout(() => {
+          button.textContent = "Copy";
+          button.classList.remove("copied");
+        }, 2000);
+      }
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(email).then(showCopied);
+      } else {
+        const tempInput = document.createElement("textarea");
+        tempInput.value = email;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand("copy");
+        document.body.removeChild(tempInput);
+        showCopied();
+      }
+    }
+  </script>
 
 </body>
 </html>
